@@ -1,0 +1,62 @@
+{
+  "ModId": "p5r.joe.fullnames",
+  "ModName": "P5R Full Character Names",
+  "ModAuthor": "JoeKoh27",
+  "ModVersion": "1.0.0",
+  "ModDescription": "English full speaker names generated locally at launch, with dynamic dialogue compatibility.",
+  "ModDll": "FullNames.Dynamic.dll",
+  "IsLibrary": false,
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "crifs.v2.hook"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p5r.exe"
+  ],
+  "PluginData": {
+    "GitHubDependencies": {
+      "IdToConfigMap": {
+        "crifs.v2.hook": {
+          "Config": {
+            "UserName": "Sewer56",
+            "RepositoryName": "CriFs.V2.Hook.ReloadedII",
+            "UseReleaseTag": false,
+            "AssetFileName": "Mod.zip"
+          },
+          "ReleaseMetadataName": "CriFs.V2.Hook.ReleaseMetadata.json"
+        },
+        "Reloaded.Memory.SigScan.ReloadedII": {
+          "Config": {
+            "UserName": "Reloaded-Project",
+            "RepositoryName": "Reloaded.Memory.SigScan",
+            "UseReleaseTag": false,
+            "AssetFileName": "Mod.zip"
+          },
+          "ReleaseMetadataName": "Reloaded.Memory.SigScan.ReloadedII.ReleaseMetadata.json"
+        },
+        "reloaded.sharedlib.hooks": {
+          "Config": {
+            "UserName": "Sewer56",
+            "RepositoryName": "Reloaded.SharedLib.Hooks.ReloadedII",
+            "UseReleaseTag": true,
+            "AssetFileName": "reloaded.sharedlib.hooks.zip"
+          },
+          "ReleaseMetadataName": "Sewer56.Update.ReleaseMetadata.json"
+        }
+      }
+    }
+  },
+  "ReleaseMetadataFileName": "Sewer56.Update.Metadata.json",
+  "IgnoreRegexes": [
+    ".*\\.json"
+  ],
+  "IncludeRegexes": [
+    "ModConfig\\.json",
+    "name_map\\.json",
+    "context_map\\.json",
+    "baseline_paths\\.json",
+    "\\.deps\\.json",
+    "\\.runtimeconfig\\.json"
+  ]
+}

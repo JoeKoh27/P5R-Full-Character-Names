@@ -1,0 +1,35 @@
+{
+  "EVENT_DATA/MESSAGE/E300/E333_001.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "EVENT_DATA/MESSAGE/E300/E338_001.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "EVENT_DATA/MESSAGE/E300/E342_201.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "EVENT_DATA/MESSAGE/E300/E349_002.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "EVENT_DATA/MESSAGE/E300/E349_003.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "EVENT_DATA/MESSAGE/E300/E349_006.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "EVENT_DATA/MESSAGE/E500/E511_310.BMD": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "FIELD/NPC/FNPC001_003_00.BF": {
+    "Okumura": "Kunikazu Okumura"
+  },
+  "SCRIPT/FIELD/FSCR6000_073_000.BF": {
+    "Saeki": "Kaya Saeki"
+  },
+  "SCRIPT/FIELD/FSCR6000_076_000.BF": {
+    "Tsumano": "Chiyo Tsumano"
+  },
+  "SCRIPT/FIELD/FSCR6000_083_000.BF": {
+    "Tamako": "Tamako Takuno"
+  }
+}

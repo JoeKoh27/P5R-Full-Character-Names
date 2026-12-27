@@ -8,17 +8,23 @@ Displays identified characters' full English names in dialogue speaker nameplate
 2. Use the GameBanana Reloaded-II 1-Click Install button, or drag the release archive onto Reloaded-II. Enable P5R Full Character Names.
 3. Launch through Reloaded-II. The mod reads your installed game archives and prepares the nameplate overrides automatically during startup.
 
-CRI FileSystem V2 Hook is the sole external Reloaded-II mod dependency. Its download metadata is included. No Python, Build-Mod.cmd, Persona Essentials, or Ryo Framework is required by Full Character Names. Ryo Framework is needed separately if you use Voiced Party and NPCs.
-
-If you used an earlier local-generator version, replace its old Full Character Names folder with this release. The mod automatically handles Voiced Party and other supported dialogue mods by patching the effective script, preserving spoken lines and voice triggers.
+CRI FileSystem V2 Hook is the sole external Reloaded-II mod dependency. Its download metadata is included.
 
 All script changes are generated on your PC from your existing English Steam assets. No game scripts or voice assets are included. The first bind generates 3,003 vanilla redirects when no other dialogue mod supplies them. This adds a few seconds to startup. If a source cannot be safely processed, the mod preserves that source and logs the failed validation.
 
 ## Validation
 
-The managed runtime generated every standalone redirect byte-for-byte against the verified v0.5.1 build using the installed EN.CPK and BASE.CPK. With Voiced Party and NPCs v1.0.0, it produced all 2,075 merged scripts and preserved the remaining 1,461 external paths, for a total of 4,464 bound routes. The same output was verified with an older local baseline present. All source files were preserved.
+In-game testing confirmed that v1.0.0 generates nameplate overrides at launch and displays full character names in dialogue.
 
-The v0.5.0 dynamic bind passed live startup tests with and without Voiced Party. Live verification of the new automatic baseline generator remains pending.
+Using EN.CPK and BASE.CPK, the automatic generator reproduced all 3,003 standalone overrides from v0.5.1 byte for byte.
+
+In a compatibility test with Voiced Party and NPCs v1.0.0, the mod handled 4,464 file paths:
+
+- 2,075 scripts combined full character names with Voiced Party's changes.
+- 928 files matched the standalone Full Character Names output byte for byte.
+- 1,461 files supplied by Voiced Party passed through unchanged.
+
+The test produced the same results with files from an older local build present. All original files were preserved.
 
 ## Credits and references
 
